@@ -43,6 +43,22 @@ buttons are the cabinet's own buttons. Menus are plain taps; ✕ BACK is bottom-
 
 
 
+### 0.11.58.1 — 2026-12-08
+
+- Renaming your arcade on the computer no longer snaps back to Arcadeous.
+- Decor patterns you have not unlocked are greyed out and cannot be picked.
+- You use what you are looking at, not whatever happens to be nearby. A faint + marks the centre of the view.
+- Cabinets break down and jam less often, and the breakdown limit now survives saving and loading.
+- Customers queue in order, never past the line limit, and the change machine line moves much faster.
+- Customers no longer chase the change machine while you carry it.
+- Leaving a game is instant, and every customer is still where you left them.
+- Games no longer draw over the frame around their screen.
+- Store hours sit under the OPEN sign, and your next delivery counts down on screen.
+- The tutorial goes in order: a later step waits until the earlier ones are done.
+- Customers playing across the room no longer flicker their arms.
+- A used cabinet arrives in a crate outside the front door. Click it to place the machine; if it will not fit where you try, it goes back in the crate.
+- Machines can no longer be placed in front of the front door.
+
 ### 0.11.57.1 — 2026-11-25
 
 - **Same build as the PC and Steam release (0.11.57).** Its change is for PC: a controller can type in every text box through
