@@ -43,6 +43,10 @@ buttons are the cabinet's own buttons. Menus are plain taps; ✕ BACK is bottom-
 
 
 
+### 0.11.60.1 — 2026-12-11
+
+- **The repair lesson always has something to repair.** In your first week, the step that sends you to find a broken machine used to show up the night before anything broke. Now a machine breaks the moment the step appears.
+
 ### 0.11.59.1 — 2026-12-10
 
 - **Pinball has been removed from the game.** If your arcade had one, it is gone and you get back everything you paid for it (every cabinet and the licence), plus $1,000.
