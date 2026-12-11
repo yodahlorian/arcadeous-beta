@@ -43,6 +43,13 @@ buttons are the cabinet's own buttons. Menus are plain taps; ✕ BACK is bottom-
 
 
 
+### 0.11.59.1 — 2026-12-10
+
+- **Pinball has been removed from the game.** If your arcade had one, it is gone and you get back everything you paid for it (every cabinet and the licence), plus $1,000.
+- **Ticket games now arrive together at level 6:** three ticket machines, the redemption booth, the prize wall and restocking for both. Two more ticket machines unlock at each of levels 7, 8 and 9.
+- **The prize wall hangs on the back wall by itself** once it unlocks. You no longer buy or place it. If you had already bought one, you get that money back too.
+- Machines can no longer be placed in front of the prize wall. A cabinet already standing there is moved to a free spot.
+
 ### 0.11.58.1 — 2026-12-08
 
 - Renaming your arcade on the computer no longer snaps back to Arcadeous.
