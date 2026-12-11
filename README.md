@@ -43,6 +43,10 @@ buttons are the cabinet's own buttons. Menus are plain taps; ✕ BACK is bottom-
 
 
 
+### 0.11.62.1 — 2026-12-11
+
+- **Closing the game is clean.** Quitting could end in an error behind the scenes as the game shut down. Nothing was ever lost, and now it closes cleanly.
+
 ### 0.11.60.1 — 2026-12-11
 
 - **The repair lesson always has something to repair.** In your first week, the step that sends you to find a broken machine used to show up the night before anything broke. Now a machine breaks the moment the step appears.
