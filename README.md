@@ -43,6 +43,10 @@ buttons are the cabinet's own buttons. Menus are plain taps; ✕ BACK is bottom-
 
 
 
+### 0.11.66.1 — 2026-12-12
+
+- **The street no longer flickers.** Turning the camera made the road flash between shades, with dark blocky patches. The ground under the street sat at exactly the same height as the road, so the two fought over every pixel. Now the road always wins.
+
 ### 0.11.64.1 — 2026-12-11
 
 - **A day log.** Click the day in the top-left bar (or press L) for a calendar of every day: customers, earnings, what broke, what you repaired, coin jams and the day's events.
@@ -51,21 +55,21 @@ buttons are the cabinet's own buttons. Menus are plain taps; ✕ BACK is bottom-
 - **Coin jams come in two kinds.** Sometimes the coins fall straight through and the game plays for free; sometimes the mech holds the coin and the machine will not start. Either way, clearing it is free.
 - **Any colour on every surface.** Carpet, walls, ceiling, tickets and the sign each get a Custom colour pair: one colour for the background and one for the pattern.
 - **Neon in any colour.** The OPEN sign and the tubes over the front door each get their own colour picker.
-- **Carpet motifs are bigger and spaced out,** alternating across the floor.
+- **Carpet motifs are bigger and spaced out.** They alternate across the floor.
 - **There is a moon.** It rises over the street at night.
 - **The back room has room to work.** The parts shelves stand further from the computer, and the shelf you are looking at is the one you use, so you no longer have to stand dead in front of the PSU shelf.
 - **The change machine line keeps moving.** After a day or two, one customer could hold the counter without using it, and the whole line waited, gave a thumbs down and walked out.
 - **Customers walk through each other** instead of jostling and jittering in a crowd.
 - **Scrolling a cabinet's colours while placing it** no longer turns it solid white.
-- **Event banners wrap and stay up long enough to read,** so a celebrity's visit no longer runs off the screen.
+- **Event banners wrap and stay up long enough to read.** A celebrity's visit no longer runs off the screen.
 - **The Decor page opens much faster.**
-- **You start outside the cinema's ticket booth, not inside it,** and you can no longer walk through the booth.
+- **You start outside the cinema's ticket booth, not inside it.** You can no longer walk through the booth either.
 - **No more flicker** on the street signs and the door frame.
 - **Frogger:** no more dying for no reason when hopping from log to log.
 - **Snake's head stays on its body.** Moving left or down, the head was drawn one square off, on top of its own neck. The same fix puts every mirrored sprite in every game exactly where it belongs.
 - **Chomp Man** turns smoothly instead of skipping frames at corners.
 - **The parts computer shows prices in dollars.**
-- **Closing the game is clean,** and the Discord status reconnects if Discord was not ready when the game started.
+- **Closing the game is clean.** The Discord status also reconnects if Discord was not ready when the game started.
 
 ### 0.11.62.1 — 2026-12-11
 
