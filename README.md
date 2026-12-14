@@ -43,6 +43,13 @@ buttons are the cabinet's own buttons. Menus are plain taps; ✕ BACK is bottom-
 
 
 
+### 0.11.68.1 — 2026-12-13
+
+- **Customers no longer give up at the change machine.** After a day or two, customers would walk to the change machine, get a red thumbs down and walk out, even with the machine full and working, until you reloaded. Returning customers were carrying a timer over from the day before, so after getting change they could not pick a game. Every new day now starts them fresh.
+- **The cash collector works quietly.** Emptying machines no longer pops a message in the middle of the screen every time. The day log now shows one line for the day: how many boxes your collector emptied and how much they collected.
+- **The end-of-day screen fits on screen.** On a busy night (rent due, a level up, several unlocks) the summary ran off the bottom. It now scrolls, and the Start the next day button always stays in view.
+- **No more flicker at the front door.** The floor laid for the neighbouring shops' window displays ran under your doorway at exactly your floor's height, so the two flashed against each other. The door glass also sat exactly on its frame. Both fixed.
+
 ### 0.11.66.1 — 2026-12-12
 
 - **The street no longer flickers.** Turning the camera made the road flash between shades, with dark blocky patches. The ground under the street sat at exactly the same height as the road, so the two fought over every pixel. Now the road always wins.
