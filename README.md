@@ -43,6 +43,19 @@ buttons are the cabinet's own buttons. Menus are plain taps; ✕ BACK is bottom-
 
 
 
+### 0.11.72.1 — 2026-12-15
+
+- **Customers play again.** If two of your machines were clipping into each other, customers could gather in corners and groups and stop playing, and a whole day could earn nothing.
+- **Machines can no longer clip into each other.** Placement now checks each machine's real shape, so two machines set corner to corner or at different angles can no longer cut into each other. The spot shows red with "it would clip into ...".
+- **Your save is repaired.** The first time you load after this update, any machine already clipping into another is moved to a clear spot. Machines that are only close together stay where they are.
+
+### 0.11.70.1 — 2026-12-15
+
+- **Attract screens cycle properly again.** After their first demo, machines got stuck showing the high score board for the rest of the day. They now run through their demos the way an arcade machine should.
+- **Stockhands stock deliveries.** A hired stockhand never put delivered parts away. Now they do.
+- **Your view sits a little lower,** so the arcade no longer feels like you are looming over it.
+- **Cinema posters** now hang either side of the ticket booth.
+
 ### 0.11.68.1 — 2026-12-13
 
 - **Customers no longer give up at the change machine.** After a day or two, customers would walk to the change machine, get a red thumbs down and walk out, even with the machine full and working, until you reloaded. Returning customers were carrying a timer over from the day before, so after getting change they could not pick a game. Every new day now starts them fresh.
