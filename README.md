@@ -43,6 +43,15 @@ buttons are the cabinet's own buttons. Menus are plain taps; ✕ BACK is bottom-
 
 
 
+### 0.11.74.1 — 2026-12-17
+
+- **Hopper always gives you a way across.** Diving turtles were meant to surface again, but some rows of them stayed underwater for good, so a river row could come up with nothing on it to jump to. Turtles now dive and come back up, only half of a turtle row ever goes under at once, they blink before they dive, and logs are spaced so one always reaches you within a few seconds. The attract demo plays properly now too.
+- **Claim's demo fences off ground again.** It used to draw one fence, drive into a corner and sit there. It now claims ground the way a player does.
+- **Super Claim: the empty shield means something.** When your shield runs out, the hunters now come for you, so waiting on your own ground is no longer free. Each new life starts with a full shield.
+- **Chrono Flight and Chrono Flight II keep the pressure on.** Enemy planes you outflew used to fall behind for good, so holding one heading left an empty sky. They now come back around ahead of you.
+- **Snake waits for you.** The snake used to set off the moment the coin dropped and could hit the wall before your hand was on the stick. It now holds still for 2 seconds, or until your first turn.
+- **Every cabinet checked.** After the Hopper fix I played every screen game in the arcade with an automated test: left alone, mashed with random input, and in its attract demo, looking for losses you cannot avoid, games that never end, things off screen and controls that do nothing. The fixes above are what it found.
+
 ### 0.11.72.1 — 2026-12-15
 
 - **Customers play again.** If two of your machines were clipping into each other, customers could gather in corners and groups and stop playing, and a whole day could earn nothing.
