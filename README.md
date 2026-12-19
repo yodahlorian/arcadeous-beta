@@ -43,6 +43,21 @@ buttons are the cabinet's own buttons. Menus are plain taps; ✕ BACK is bottom-
 
 
 
+### 0.11.77.1 — 2026-12-18
+
+- **Music is half as loud.** The music now sits under the effects instead of over them.
+- **Cabinet colourways are right.** A colourway now sets the cabinet's main colour, so emerald is green, not brown.
+- **Cocktail cabinets stay out of the wall.** They no longer sink into the wall behind them.
+- **The sun is in the sky.** You can now see the sun during the day.
+- **Coins, not quarters.** Outside the US and Canada the game says coins instead of quarters.
+- **Neon changes straight away.** Neon colours you pick on the computer now change the sign at once.
+- **No more glare.** Cabinet lights no longer glare on customers' faces.
+- **Readable diagnostics.** The parts diagnostics panel widens so every line can be read.
+- **Safer binning.** The bin can no longer be reached through the back-room wall, and binning a part that still has life left asks you to hold the click to confirm.
+- **Move mode.** Press M, click a cabinet to pick it up, and press Esc to put it back where it was.
+- **Customers line up properly.** They step right onto their spot and face the machine before they play, and no longer stand inside each other.
+- **A better first repair.** In the tutorial the used cabinet now comes before the repair lesson. The first one is free, and it is a wreck: a dead power supply and every other part nearly worn out. A new step rebuilds a part at the workbench, which stays locked until then. The app is now called Used Cabinets.
+
 ### 0.11.76.1 — 2026-12-18
 
 - **Bays for every part.** The bench is rebuilt around the parts you actually repair: docks the power supplies plug into, mats the game boards lie on, clamps for coin mechs, and cradles for picture tubes on two shelves underneath.
