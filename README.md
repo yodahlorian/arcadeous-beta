@@ -43,6 +43,28 @@ buttons are the cabinet's own buttons. Menus are plain taps; ✕ BACK is bottom-
 
 
 
+### 0.11.76.1 — 2026-12-18
+
+- **Bays for every part.** The bench is rebuilt around the parts you actually repair: docks the power supplies plug into, mats the game boards lie on, clamps for coin mechs, and cradles for picture tubes on two shelves underneath.
+- **Upgrades add a bay of every kind.** You start with one bay of each. Each bench upgrade (money, the prize shelf, level 8) now adds one more bay of every kind, up to four of each, instead of a single extra slot.
+- **See the work.** A part on the bench sits in its own bay with a lamp beside it: amber while it is being worked on, green when it is ready to collect. A full set of power supply docks no longer stops a board going on its mat.
+- **A proper test setup.** A bench meter with red and black test leads lives on the shelf above the mats.
+- **Easier to use.** Look at any part of the bench to open its menu.
+- **Watch your stock grow.** New racking with four decks per bay, and a sign over every bay that shows what is stocked and how much. Parts fill the bottom deck first, front row first, so you can see a delivery go onto the shelf.
+- **Stored the way a real stockroom keeps them.** Picture tubes stand face out on a stepped rack (16 per bay, up from 3), game boards stand in card racks (40, up from 6), and power supplies (104) and coin mechs (48) stand in neat rows.
+- **A desk someone works at.** The computer is rebuilt in period detail: a CRT monitor with a rounded bezel and our logo drifting round the screen as a screensaver, a full keyboard, a ball mouse, a desk phone with a coiled cord, a tower with its drives and lights, a desk lamp, and every cable running to the back of the computer. Someone has left their coffee and a few tokens on the desk.
+- **Technicians work like technicians.** They check a fault again before fixing it, keep the parts they pull instead of binning them, and never fit a part that is dead.
+- **Technicians use the workbench.** They collect finished bench jobs, pull dead parts for a rebuild when you allow it, and swap out and service worn parts below your threshold, but only when you have a healthier spare on the shelf.
+- **No more stuck queues.** A job a technician cannot finish is set aside instead of blocking everything behind it, and staff messages go to the day log instead of popping up over your game.
+- **Cars.** Five period cars now park on the street: a sedan, a wood-panelled station wagon, a hatchback, a minivan and a pickup, each built from photos of the real thing.
+- **Phone booths, hydrants and posters.** Two kinds of phone booth, a classic and a glass one, plus hydrants, and cinema posters either side of the ticket booth.
+- **New faces.** 15 new hair styles, baseball caps (some worn backwards), beanies, glasses, sunglasses, headphones, jackets and two-tone outfits, beards, moustaches and goatees, and teenagers in the crowd. The people already in your arcade keep the faces they had.
+- **Clothes move with people.** Jackets and trousers now bend with the body when someone leans in to pay or sits down.
+- **Keyboard rebinding.** Settings > Keyboard lets you rebind walking, sprint, crouch, use, the play button, rotate, build, the day log and hide HUD. A change swaps the two keys so nothing is ever left unbound, and the on-screen prompts follow your keys.
+- **Game speed.** Choose 0.5x, 1x, 2x or 4x in Settings > Game. 2x is the pace the game has always run at; a full day takes 72, 36, 18 or 9 minutes.
+- **Your currency.** Pick your region in Settings > Game, or type your own symbol and choose where it sits. Money is written the way your region writes it, and prices are scaled so a game costs what a play cost there. Switching never touches your save.
+- **Tidier tabs.** Settings now has five tabs: Sound, Display, Controller, Keyboard and Game.
+
 ### 0.11.74.1 — 2026-12-17
 
 - **Hopper always gives you a way across.** Diving turtles were meant to surface again, but some rows of them stayed underwater for good, so a river row could come up with nothing on it to jump to. Turtles now dive and come back up, only half of a turtle row ever goes under at once, they blink before they dive, and logs are spaced so one always reaches you within a few seconds. The attract demo plays properly now too.
