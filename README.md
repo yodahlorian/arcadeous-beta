@@ -43,6 +43,11 @@ buttons are the cabinet's own buttons. Menus are plain taps; ✕ BACK is bottom-
 
 
 
+### 0.11.79.1 — 2026-12-19
+
+- **The free used cabinet arrives.** In the tutorial, taking the free used cabinet gave you its licence but no cabinet. It now arrives in its crate like any other, and if you were stuck on that step, taking it again works.
+- **Customers stop reaching across the room.** A customer who wanted another go but had run out of coins walked to the change machine still holding the last game's controls, arms out toward it. They now let go of the game before they walk away.
+
 ### 0.11.77.1 — 2026-12-18
 
 - **Music is half as loud.** The music now sits under the effects instead of over them.
