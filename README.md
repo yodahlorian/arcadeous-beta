@@ -43,6 +43,20 @@ buttons are the cabinet's own buttons. Menus are plain taps; ✕ BACK is bottom-
 
 
 
+### 0.11.81.1 — 2026-12-20
+
+- **The whole street is rebuilt.** Every shop front and interior is now full 3D: real shopfronts with glass bays and tiled door recesses, a proper sign for each trade, and every shop 5 m deep and fully furnished.
+- **Shop by shop.** The movie theater has a marquee with chasing lights, a ticket booth, a full popcorn machine and six original movie posters. The bar has its jukebox, pool table and booths. The diner, laundromat, pizza place, barber, record store, pawn shop and grocery are all fitted out, and wall clocks run on game time.
+- **The buildings above the shops.** Real brick in four colours, three window styles (sash, arched and 1930s steel), stone bands, cornices on every roofline, and chimneys, air-conditioning units and water towers on the roofs. The buildings on your side of the street now vary in height.
+- **A wider street.** There's a parking lane on each side now, with cars parked along both curbs.
+- **Your back room** uses your shop's carpet, walls and ceiling, and its lamp takes your lighting colour.
+- **The Origin carpet.** The carpet your shop came with is now a free choice in Decor, always available.
+- **Pattern size and rotation.** Two new sliders size and turn the pattern on every patterned surface, the Origin carpet included.
+- **A backdrop for your name.** A rounded panel behind your shop's name on the back wall, with its own colours and patterns in Decor.
+- **A new tutorial step.** Once patterns unlock, the tutorial shows you how to lay one, and your first pattern is free.
+- **Customers play from in front of the machine.** Some customers started a game from their place in the queue, arms stretched out a metre or more to the controls. They now step up to the machine first. (Thanks to the player who sent the screenshot.)
+- **The parts bin says "exhausted"** instead of "finished", and the shop readout says "curb appeal".
+
 ### 0.11.79.1 — 2026-12-19
 
 - **The free used cabinet arrives.** In the tutorial, taking the free used cabinet gave you its licence but no cabinet. It now arrives in its crate like any other, and if you were stuck on that step, taking it again works.
