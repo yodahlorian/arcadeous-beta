@@ -43,6 +43,55 @@ buttons are the cabinet's own buttons. Menus are plain taps; ✕ BACK is bottom-
 
 
 
+### 0.11.83.1 — 2026-12-24
+
+### New
+- **Every cabinet redesigned.** Each game's cabinet has its own artwork: side art, marquee, bezel and control panel, plus a poster for every game.
+- **Pete's Parts.** An electronics parts store on Main Street, beside the cinema. Fill in Pete's order book for components and donor units, carry the box home, and stock your bench bins. His shelves are packed with real parts, and the donor shelf holds game boards, power supplies, coin mechs and picture tubes.
+- **Zach's Wholesale.** Used cabinets are now sold in a real shop, on the other side of the cinema. Every day five machines stand on his floor, switched off and sold as seen. Pay to know more: a free look-over gives the condition, a $15 inspection checks each part, and a $35 bench test gives the exact health and finds hidden faults. Buy from his stock list and it is delivered to your door. This replaces the Used Cabinets app on the computer, and your first used cabinet is still free.
+- **Hands-on bench repairs.** Four repair games at the workbench: the game board, the picture tube, the power supply and the coin mech. Find the fault with the meter, desolder it, fit the new part, solder it in, and prove it with the power test. A clean repair gives the part a little extra health.
+- **The hanging leaderboard.** A four-sided split-flap board hangs from the arcade ceiling. One pair of faces shows MOST 1STS and TOTAL POINTS, and the other pair shows two random games' top 10. They swap every 40 seconds with a full flap wave.
+- **World leaderboards on Steam.** Every game has its own leaderboard, plus Total Points, and your new bests go up automatically. Settings > Leaderboards: Global (everyone), Friends (your Steam friends) or Local (this arcade's own records, no Steam needed).
+- **Wall decor.** Movie and black-light posters, neon signs (ARCADE, GAMES, TOKENS, OPEN, a shooting star), neon digital clocks in 12-hour and 24-hour time that run on game time, a GAME ROOM mirror, house rules and a price sign. Buy them from the build menu, hang them on any wall, and move or sell them later. Decor lifts your arcade's appeal and your customers' mood.
+- **The computer, redesigned.** A period desktop: every app is a proper window with working menus and F1 help, and your task card docks as a window while the computer is open.
+- **Bench bays per part type** in the Workshop.
+- **New mood icons,** drawn as pixel art, plus a heart for a customer who loved their play.
+
+- **The redemption booth.** A glass prize counter you place yourself from the build menu, free. It is an L of glass showcases full of clear bins of prizes: mini figures, bouncy balls, rings and foam dice, each bin tagged with its ticket price. Stock it from its menu; it arrives empty. When a customer cashes in, you watch their prize lifted out of its bin and handed over the counter, and an empty bin stays empty until you restock. Once you have ticket machines on the floor, the shop needs a booth before it can open. Move it any time from its menu.
+- **The prize collection.** Your toy collection now has its own display: walnut display cases hung along the back room wall, one set to a bay, each set on a stepped stand from Common at the front to Legendary at the back. Beside them is an 80s capsule vendor packed with capsules that churn when you are near. Your six favourites are shown in a lit case above the back room door, facing the arcade.
+- **A bigger back room.** The back room runs further back, with the parts shelves, the repair bench and the bin along one wall and the computer at the far end. The door to the arcade has moved along a little.
+- Name your staff: give each hired worker a nickname in the Staff program. It shows in the staff list and the Day Log, and stays when you change their grade.
+
+### Improved
+- The end-of-day report is now a printed till tape: money in and money out, net for the day, cash in hand and what is still in the machines, rent due and whether your cash covers it, the day's customers, games played and best three machines, breakdowns, jams and fixes, then experience and unlocks. Click to print it all at once.
+- Your arcade's door, the hanging leaderboard and your shop name on the back wall now line up on the centre of the arcade floor at every size.
+- The ceiling is raised to fit the leaderboard, and your shop name on the back wall shows beneath it from the door.
+- Money follows your Region everywhere: prices, signs and order books. Signs already on the wall update when you change the region.
+- The TOKENS, GRAND OPENING and HIGH SCORES posters by the entrance are gone, so your walls are yours to decorate.
+- Expansion on the computer is just Widen and Deepen. The change machine and cabinets are in the build menu.
+- Doors and drawers close by themselves once the job is done: emptying the bill mech, refilling the quarter drawer, emptying a cash box, fitting a part and putting on a new ticket roll.
+- Every machine part has one name everywhere: Power Supply, CRT, Game Board and Coin Mech. On a machine, the doors are the screen and the coin door.
+- The top bar shows the day of the week, so the opening hours by the door make sense.
+- The Day Log is a program on the computer. L still opens it anywhere.
+- The workbench says plainly when a part is dead and cannot be repaired, and when it is good and needs nothing. It no longer offers to rebuild a healthy part.
+- Tutorial hints name the computer program to use, and Zach's and Pete's open their order books at their own tutorial step (you can still walk in and look around).
+- Breakdowns scale with the size of your floor: more cabinets, more breakdowns, so a technician on a big arcade has real work every day.
+
+- Wall decor is unlocked as you level up: the house rules and price signs from the start, then posters, neon and clocks over the levels, up to the big ARCADE neon at level 10. Game posters come with their game's license. If you are already past a level, everything up to it is open straight away, and decor already on your walls stays.
+
+- One-page tips teach what the first week does not reach, the first time it happens: a jammed coin mech, a full cash box, a full bill mech, rent you cannot yet cover (rent cannot be paid late), and the end of the first week. Level-ups now say what each new system is and where to find it, and the ticket machines' payout dial is explained when they arrive.
+
+### Fixed
+- Bespoke machines (Alley Roller, Buzzer Beater, Coin Pusher, the claw and others) no longer clip into the walls, including ones already placed in your save.
+- Customers no longer reach through the claw machine's glass to collect a prize.
+- Customers waiting at a claw machine that has been turned no longer stand inside its glass case.
+- A machine moved out of a wall on load could land where customers could not reach it. It now goes where they can.
+- The right side of the computer's monitor bezel no longer gets cut off on some screen shapes.
+- Customers in sunglasses no longer flash their eyes through the lenses when they blink.
+- A coin mech jam that locks the machine now really locks it (it used to behave like a free-play jam).
+- Control panel score tables print each row's points properly, with no magenta boxes, and never borrow another game's picture.
+- On two-player control panels the tips and score tables no longer sit under the button labels, and the 1-PLAYER and 2-PLAYER labels no longer print over each other.
+
 ### 0.11.81.1 — 2026-12-20
 
 - **The whole street is rebuilt.** Every shop front and interior is now full 3D: real shopfronts with glass bays and tiled door recesses, a proper sign for each trade, and every shop 5 m deep and fully furnished.
