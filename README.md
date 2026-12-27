@@ -43,6 +43,11 @@ buttons are the cabinet's own buttons. Menus are plain taps; ✕ BACK is bottom-
 
 
 
+### 0.11.88.2 — 2026-12-26
+
+### Fixed on phones
+- **Drop-down lists scroll now.** On a phone, a long list ran off the screen and there was no way to reach the rest: patterns, colours, regions, all of them. Every drop-down now opens as a big list you drag with your finger. Tap a row to pick it, tap beside the list to close it.
+
 ### 0.11.88.1 — 2026-12-26
 
 This catches the phones up with the big holiday update. The whole tutorial was also tested again by touch, start to finish, and what got in the way is fixed.
