@@ -43,6 +43,48 @@ buttons are the cabinet's own buttons. Menus are plain taps; ✕ BACK is bottom-
 
 
 
+### 0.11.88.1 — 2026-12-26
+
+This catches the phones up with the big holiday update. The whole tutorial was also tested again by touch, start to finish, and what got in the way is fixed.
+
+### Fixed on phones
+- **Hanging decor crashed the game.** Picking a poster, a neon sign or anything else for the walls closed the game on the spot. It's fixed, and you get PLACE and CANCEL buttons while you're holding it.
+- **Turning a part on the workbench.** If a new part comes out of the bin the wrong way round, there's a Turn it round button now. Before, a phone had no way to do it.
+- **Order forms that fit a thumb.** Zach's BUY boxes and the minus at Pete's have much bigger touch areas.
+- **Instructions in phone words.** The bench, Zach's and the decor task say tap, BUILD and PLACE.
+
+### New
+- **New art on every cabinet.** New side art, marquees, bezels, control panels and posters. The sit-down tables have a coloured edge that follows their colourway.
+- **The big machines, rebuilt.** The Claw, Buzzer Beater, High Rise, Tumbler, Gopher Bash, the Puck Table, Rhythm Pad, High Striker, Drop Zone and the change machine all have new bodies, modelled on the real thing.
+- **A new coin pusher.** About 600 thin coins that lean, overlap and hang over the edge, prizes in the pile, and a gold tower that walks to the front and goes over. Your pile is saved, and customers play the same one.
+- **Pulling a toy is an event.** The capsule rises, cracks open and falls away, and your toy grows and turns in a light show for its rarity. When ticket machines open there's a short lesson, and your first pull is free.
+- **Repairs, taught properly.** The first week walks you through a hand repair: test until you've found every dead piece, buy exactly those at Pete's, fit them, then strip a part for its good pieces. Red circles show the way, and you can keep them on in Settings.
+- **Stripping several parts at once.** Free as many parts as you like with the iron, then lift them all out.
+- **The prize booth.** It starts empty and has its own spot by the back room. Order prizes in batches of 5, set a ticket price for each kind, and carry the box to the bins.
+
+### Improved
+- **Quicker deliveries.** Spare parts take 8 to 15 seconds instead of up to two minutes. A delivery you've paid for is still at the door if you quit before picking it up.
+- **Customers behave better.** They walk in before they take a place in line, lines can be longer, they use the change machine properly, and nobody gets stuck on the spot next to it.
+- **A clearer end of day.** The report shows bills exchanged as money in, and lists your machines by number of plays.
+- **A better street.** New parked cars, a round of fixes in every shop, and real cardboard boxes and wooden crates for your deliveries.
+- **A computer tidy-up.** Store Control sets play length, prices, payouts and prizes in one place. The license list sorts by its headings and can hide what you own.
+- **Game speed.** There's a new 1.5x between 1x and 2x. Your old save keeps its day length.
+
+### Fixed
+- **The workbench softlock.** A part on the workbench could leave you with nothing you could do to it, and the tutorial stopped there. I'm sorry if it cost you a save.
+- **Black-light posters** were plain white. They glow again.
+- **Ordering prizes** with too little money no longer pops up the same message over and over.
+- The carpet no longer repeats in a grid, walls meet when you expand, and Ice Push has retired. If you owned it, you get its full price back.
+
+### 0.11.85.1 — 2026-12-24
+
+### Fixed
+- **The free cabinet arrives.** Buying your first cabinet at Zach's puts its crate at your front door straight away. It only showed after a save and reload, which could leave the tutorial stuck.
+- **How to order at Zach's.** His order form now says plainly how to tick the boxes.
+- **Cabinet colours.** Any cabinet set to a colourway was showing its artwork in the wrong colours. The colour data never made it into the game files; it's in now.
+- **Cabinet edging on the right side.** The trim lines that follow the front edge of the side art were landing across the middle of the right-hand side on 64 cabinets. Both sides match now.
+- **The empty shop is boarded up properly.** The boards over the unrented arcade cover the front door and the name again.
+
 ### 0.11.83.1 — 2026-12-24
 
 ### New
