@@ -43,6 +43,31 @@ buttons are the cabinet's own buttons. Menus are plain taps; ✕ BACK is bottom-
 
 
 
+### 0.11.89.1 — 2026-12-28
+
+This one's about the outside of the building.
+
+### New
+- **Make the front your own.** Open Storefront on the computer and tap Designs. There are fifteen to start with: signs, awnings, walls, roof lights and things for the pavement, from a movie palace marquee that lists the games on your floor to a red carpet at the door. Buy one once and swap whenever you like. Every design you own brings a few more people in.
+- **Wear you can see.** Letters and neon go out one at a time, paint peels, rain streaks the brick, and the windows get dirty. Repairs show up right away, there's a Restore all button, and the bill grows with your shop.
+- **A real window display.** Prizes and presents on the sill and stars over them. It doesn't take any floor space.
+
+### Improved
+- **High score bonus.** First place on a machine's board pays $10, second $5 and third $2.50, every time. The screen used to promise $50 and pay 50 cents.
+- **Levels come from running the arcade.** Playing your own machines doesn't give experience anymore.
+- **Cars.** Clear glass from every side, and whitewall tires that don't blink while you look around.
+- **The change machine.** The quarters inside sit in a real heap, and the coin bowl has its steel back.
+
+### Fixed
+- The big 3D machines only say NEW HIGH SCORE when you've earned it.
+- You can walk right up to the far wall of the theater.
+- The bins at Pete's and in your back room hold real trash.
+- The D in twelve cabinet names doesn't look like an O anymore.
+
+### Fixed on phones
+- **The street at night.** The arcade's sign lights up its own wall and pavement now, the way it does on a computer. On a phone the front used to stay dark after sunset.
+- **The sky.** It has its colour back by day. It used to be plain white.
+
 ### 0.11.88.2 — 2026-12-26
 
 ### Fixed on phones
