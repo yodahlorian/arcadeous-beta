@@ -43,6 +43,13 @@ buttons are the cabinet's own buttons. Menus are plain taps; ✕ BACK is bottom-
 
 
 
+### 0.11.97.1 — 2026-12-29
+
+### Fixed
+- **Training no longer crashes the game.** This hit saves that already had staff before the last update.
+- **The work week is saved.** Changes to those employees' days were lost.
+- **Your old crew is back at work.** They come back with what they knew, five days a week, and keep any speed you trained since.
+
 ### 0.11.95.1 — 2026-12-28
 
 This is a big one: four new ticket machines, a prize counter you run yourself, and a crew you can train.
