@@ -43,6 +43,28 @@ buttons are the cabinet's own buttons. Menus are plain taps; ✕ BACK is bottom-
 
 
 
+### 0.11.95.1 — 2026-12-28
+
+This is a big one: four new ticket machines, a prize counter you run yourself, and a crew you can train.
+
+### New
+- **Four new ticket machines.** Dumper Dave's, Record Breaker, Clown Knockdown and Tornado Twist. They open at levels 10 and 11.
+- **Run the prize counter.** Guests show you the toy they want. Tap it in its bin and hand it over before they lose patience. All 36 prizes have their own bin.
+- **Employees you can train.** Give them a nickname, train them up, pick their five days and tell each one what to do. Miss their pay and they stay home. If you already had staff, check what they cost now.
+- **81 storefront designs.** Nearly all of them come in your own colors, with a new marquee part and characters from the games on your floor.
+- **The Machines page.** Set the price, the length of a game and the payout. On Clown Knockdown you also set the points and the bonus.
+- **New settings and pause menus.** Field of view, brightness, reduced flashing and more.
+
+### Improved
+- **At a machine.** The text at the bottom is one small line now, and your tickets sit in the corner instead of over the picture.
+- **Your wallet.** Real bills and tickets in place of the odd symbols.
+
+### Fixed
+- You can't get stuck in the tutorial by closing up before the change machine is refilled. The sign tells you what's left to do, and a save that was already stuck carries on.
+- Hopper doesn't talk about tickets anymore. It's a quarter game: it plays for score and pays nothing.
+- Wall decor stays on its wall when you expand the shop.
+- The start line on the flat screen cabinets doesn't run into the line above it anymore.
+
 ### 0.11.89.1 — 2026-12-28
 
 This one's about the outside of the building.
