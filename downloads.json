@@ -1,5 +1,5 @@
 {
- "retired": 302,
+ "retired": 313,
  "history": [
   {
    "asset": "Arcadeous-0.11.26.ipa",
@@ -530,6 +530,16 @@
    "asset": "Arcadeous-0.11.97.1.apk",
    "downloads": 0,
    "retired": "2026-12-29 16:16:05"
+  },
+  {
+   "asset": "Arcadeous-0.11.97.1.ipa",
+   "downloads": 11,
+   "retired": "2026-12-30 14:42:23"
+  },
+  {
+   "asset": "Arcadeous-0.12.1.1.apk",
+   "downloads": 0,
+   "retired": "2026-12-30 14:42:23"
   }
  ],
  "note": "downloads of betas whose release was replaced (AltStore + direct)"

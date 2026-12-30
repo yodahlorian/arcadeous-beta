@@ -43,6 +43,31 @@ buttons are the cabinet's own buttons. Menus are plain taps; ✕ BACK is bottom-
 
 
 
+### 0.12.1.1 — 2026-12-30
+
+**Insert Person to Continue**
+
+### New
+- **Everybody in town is a real person now.** New faces, hair, clothes and walks, nobody the same twice. They pay, play, throw, roll, dance and drive with their own hands.
+- **Zach runs his shop.** He's behind the counter while you're open and at his bench after closing. Some days he visits you instead.
+- **Pick who you hire.** Woman or man, then hit Random until you like them. That's who shows up for work.
+- **People come out of the shops.** Your customers walk out of the diner, the pizza place, the barber and every other open shop on the block, use the crosswalk, and head back into a shop when they're done.
+- **Real lines.** However many people need change, they line up in rows next to the machine and stay out of your doorway. Same thing at the prize counter.
+- **Packed means packed.** Your arcade only holds so many people, and every machine you add makes room for more. The end of day receipt tells you how many it was too packed for.
+- **Your building starts worn out.** Peeling paint, dirty windows, dead neon. That's what the old owner left you.
+- **Repair the storefront.** It's the new last task of the first week, and it opens the Storefront program right then. It isn't a level 5 unlock anymore.
+
+### Changed
+- **Closing time.** Everybody walks out at closing, and you can shut the doors once the last one is outside. They hurry home so the street is clear for the next day.
+- **Opening time.** The first customers are already on their way when you flip the sign.
+- A new game takes in a little less until the front is repaired. After that, more people come in.
+- If you finished the first week already, nothing changes for your shop.
+
+### Fixed
+- **Chomp Man:** a long stutter can't throw him off the board anymore.
+- **Tornado Twist:** customers no longer line up on the wrong side of it.
+- **Rescue Grid:** one coin door instead of two.
+
 ### 0.11.97.1 — 2026-12-29
 
 ### Fixed
