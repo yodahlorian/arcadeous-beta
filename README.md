@@ -43,6 +43,11 @@ buttons are the cabinet's own buttons. Menus are plain taps; ✕ BACK is bottom-
 
 
 
+### 0.12.2.1 — 2026-12-30
+
+### Fixed
+- **Customers falling through the floor.** The first few people through the door each morning could sink into the floor and disappear. They stay on their feet now.
+
 ### 0.12.1.1 — 2026-12-30
 
 **Insert Person to Continue**
