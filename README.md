@@ -43,6 +43,27 @@ buttons are the cabinet's own buttons. Menus are plain taps; ✕ BACK is bottom-
 
 
 
+### 0.12.3.1 — 2026-12-31
+
+**Weather or Not, We're Open**
+
+### New
+- **Weather.** Clouds, rain, storms with thunder, and snow in winter. You see it and hear it from inside the shop too.
+- **Umbrellas and winter coats.** People dress for the day they're having.
+- **You can watch your employees work.** They empty the coin box, fill the change machine, carry deliveries in and unpack them, clean out The Claw and order at the desk. Every job has its own motions and sounds.
+- **Repairs go over the bench.** An employee takes the bad part out, carries it to the bench, then brings the good one back and fits it.
+- **Machine colours.** Every machine now comes in colours. Pick one as you place it, and it keeps that colour while you play.
+
+### Changed
+- Swapping a part takes an employee longer than before, because now they really do it. Somebody new needs about 80 seconds.
+- After a game the machine shows its high scores, with your new one blinking.
+- People are lit by the room they're standing in.
+
+### Fixed
+- **High scores.** Your best score is always on the machine's table now, with the place it really has.
+- **Stepping away counts.** Walk off in the middle of a game and the score you had goes on the table.
+- **Paid and never played.** Somebody who took too long to reach a machine once could pay for the next few games and walk off without playing them.
+
 ### 0.12.2.1 — 2026-12-30
 
 ### Fixed
